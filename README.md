@@ -13,6 +13,12 @@ garlic bread cremation, and then gets fanned by the chef as if it
 caused the fire. Review language ("One star") twisted by a reviewer
 who was never a customer.
 
+## The fanning
+
+The insult is the fanning: summoned screaming to witness the garlic
+bread cremation, the detector gets waved at like it caused the fire.
+One star, from a reviewer who never ordered anything.
+
 ## Run
 
 ```bash
